@@ -1,6 +1,6 @@
 # Portfolio project showcases
 
-Sanitised public-facing documentation for selected Discord automation and software work by Bartek Lazarowski.
+Sanitised public-facing documentation for Discord automation service concepts and an independent software overview by Bartek Lazarowski.
 
 > These pages and diagrams were written specifically for this portfolio. The visuals are illustrative concept mock-ups, not screenshots from real client servers or copies of private project interfaces. No tokens, account identifiers, customer data or proprietary implementation source are included.
 
@@ -15,4 +15,3 @@ Sanitised public-facing documentation for selected Discord automation and softwa
 
 - root-level `*.md` files — focused project briefs and scope notes
 - root-level `*.svg` files — original concept illustrations generated for this showcase
-
