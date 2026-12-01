@@ -1,6 +1,6 @@
 # Discord Ticket Bot
 
-A support workflow showcase for Discord communities that need a clearer way to handle member questions.
+An illustrative support workflow concept for a Discord bot service aimed at communities that need a clearer way to handle member questions.
 
 ## What the workflow demonstrates
 
@@ -20,13 +20,8 @@ A support workflow showcase for Discord communities that need a clearer way to h
 
 This page and its diagram are a newly written, sanitised portfolio overview. The diagram is an original illustrative mock-up, not a capture of a live customer server. No bot token, server ID, customer data or private source code is included.
 
-![Original illustrative ticket workflow mock-up](ticket-workflow.svg)
-
-## Technologies
-
-Python · Discord bot workflows · permission-aware channel setup · testing
+![Original illustrative ticket workflow mock-up](../assets/ticket-workflow.svg)
 
 ## Scope note
 
-This repository documents the concept and service scope; it does not distribute a production bot or imply a third-party customer deployment.
-
+This repository documents a service concept and its intended scope; it does not distribute a production bot or claim a completed customer deployment.
